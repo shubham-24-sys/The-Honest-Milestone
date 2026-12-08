@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Milestone – Rehearse your first investments</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;800&family=Hanken+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./public/css/style.css" />
+  </head>
+  <body>
+    <nav>
+      <a class="logo" href="#top"><i></i>Milestone</a>
+      <ul class="m">
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#futures">Futures</a></li>
+        <li><a href="#dip">The dip</a></li>
+        <li><a href="#types">Types</a></li>
+      </ul>
+      <a class="pill" href="#futures">Build my plan</a>
+    </nav>
+
+    <section class="hero" id="top">
+      <canvas id="cv" aria-hidden="true"></canvas>
+      <h1 class="d">
+        <span class="ln"><span style="--i: 0">Rehearse</span></span
+        ><span class="ln o"><span style="--i: 1">your first</span></span
+        ><span class="ln"><span style="--i: 2">investments</span></span>
+      </h1>
+      <div class="hb">
+        <p>
+          An educational simulator for Indian college students. Set a goal,
+          compare simulated growth and live through a crash, all before you
+          invest a single rupee.
+        </p>
+        <a class="pill" href="#futures">Build my plan</a>
+      </div>
+    </section>
+
+    <div class="tape">
+      <div id="tp">
+        Learn ✶ Plan ✶ Rehearse ✶ Zero risk ✶ From ₹500 a month ✶
+      </div>
+    </div>
+
+    <section class="mfs" id="about">
+      <svg class="bdg" viewBox="0 0 200 200" aria-hidden="true">
+        <defs>
+          <path id="c" d="M100 100m-78 0a78 78 0 1 1 156 0a78 78 0 1 1-156 0" />
+        </defs>
+        <circle cx="100" cy="100" r="98" fill="#2d46ff" />
+        <text
+          font-family="JetBrains Mono"
+          font-size="14"
+          fill="#fff"
+          letter-spacing="3"
+        >
+          <textPath href="#c">
+            LEARNING ONLY ✶ NO TRANSACTIONS ✶ NO KYC ✶
+          </textPath>
+        </text>
+        <rect
+          x="84"
+          y="84"
+          width="32"
+          height="32"
+          fill="#79ffc6"
+          transform="rotate(45 100 100)"
+        />
+      </svg>
+      <p class="m" style="margin-bottom: 4vh; color: var(--mut)">
+        What this is
+      </p>
+      <p class="mf" id="mf">
+        Milestone is strictly for learning and planning. You can’t invest or
+        transact here. You can only understand how it works.
+      </p>
+      <p>
+        No deposits, no SIPs, no brokerage accounts. Projections are educational
+        models, never promises or investment advice. We don’t sell products or
+        endorse providers.
+      </p>
+    </section>
+
+    <section class="stk" id="how">
+      <div class="hd">
+        <p class="m" style="color: var(--mut); margin-bottom: 2vh">
+          How it works
+        </p>
+        <h2 class="d">Three calm steps</h2>
+      </div>
+      <div class="cd" style="--k: 0; background: var(--cob); color: #fff">
+        <div class="n">1</div>
+        <h3>Set a goal</h3>
+        <div>
+          <p>
+            Pick a target like ₹10 Lakh and test what you can set aside from
+            stipend, gigs or allowance without feeling strained.
+          </p>
+          <ul>
+            <li>Sample target: ₹10 Lakh</li>
+            <li>Comfortable range: ₹1,000–₹3,000 a month</li>
+          </ul>
+        </div>
+      </div>
+      <div class="cd" style="--k: 1; background: var(--mint)">
+        <div class="n">2</div>
+        <h3>Compare possible paths</h3>
+        <div>
+          <p>
+            See Slower, Middle and Faster scenarios side by side, and how
+            contribution changes your timeline.
+          </p>
+          <ul>
+            <li>Slower: about 6%, fixed and debt</li>
+            <li>Middle: about 10%, index funds</li>
+            <li>Faster: about 13%, broad equity</li>
+          </ul>
+        </div>
+      </div>
+      <div class="cd" style="--k: 2; background: var(--org)">
+        <div class="n">3</div>
+        <h3>Understand ups and downs</h3>
+        <div>
+          <p>
+            Rehearse a simulated correction in safety and see why staying
+            disciplined protects compounding.
+          </p>
+          <ul>
+            <li>Drawdown: a −22% paper dip</li>
+            <li>Lesson: your units stay intact</li>
+            <li>Recovery: a full rebound is modelled</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="sim" id="futures">
+      <p class="m" style="opacity: 0.8; margin-bottom: 2vh">
+        Compare three illustrative scenarios
+      </p>
+      <h2 class="d">Three futures</h2>
+      <div class="sg">
+        <div class="ctl">
+          <span class="m">Monthly contribution</span
+          ><b class="big" id="cb">₹3,000</b>
+          <input
+            id="sip"
+            type="range"
+            min="500"
+            max="15000"
+            step="500"
+            value="3000"
+            aria-label="Monthly contribution in rupees"
+          />
+          <div class="chips" id="gl">
+            <button class="chip" data-g="500000" aria-pressed="false">
+              ₹5 Lakh</button
+            ><button class="chip" data-g="1000000" aria-pressed="true">
+              ₹10 Lakh</button
+            ><button class="chip" data-g="2500000" aria-pressed="false">
+              ₹25 Lakh
+            </button>
+          </div>
+          <p class="nt">
+            Drag the slider and the chips. Hover or tap the chart to read any
+            year.
+          </p>
+        </div>
+        <div>
+          <div class="pl">
+            <svg
+              id="ch"
+              viewBox="0 0 700 340"
+              role="img"
+              aria-label="Projected growth of three scenarios over 20 years against your goal"
+            ></svg>
+            <div class="tip" id="tip"></div>
+          </div>
+          <div class="sc" id="sc"></div>
+        </div>
+      </div>
+      <p class="fine">
+        Actual returns differ every year, and higher potential returns come with
+        deeper drawdowns. No scenario is right for everyone. Figures are
+        simulated, compounded monthly, and are not promises or advice.
+      </p>
+    </section>
+
+    <section class="dip" id="dip">
+      <svg
+        class="wv"
+        viewBox="0 0 1440 80"
+        preserveAspectRatio="none"
+        aria-hidden="true"
+      >
+        <path d="M0 40C240 0 480 80 720 40S1200 0 1440 40V80H0Z" />
+      </svg>
+      <p class="m" style="opacity: 0.7; margin-bottom: 2vh">
+        Market ups and downs
+      </p>
+      <h2 class="d">Rehearse the dip</h2>
+      <div class="dg">
+        <div>
+          <span class="m">Simulated fall in NAV</span
+          ><b class="dv" id="dv">−22%</b>
+          <input
+            id="drop"
+            type="range"
+            min="5"
+            max="50"
+            value="22"
+            aria-label="Market fall in percent"
+          />
+          <p>
+            NAV falls from ₹100 to <b id="nv">₹78</b>. Your fixed monthly
+            contribution now buys more units. This is rupee-cost averaging: when
+            markets recover, those extra units do the heavy lifting.
+          </p>
+        </div>
+        <div class="dp">
+          <svg
+            id="dc"
+            viewBox="0 0 600 220"
+            role="img"
+            aria-label="NAV falling then recovering"
+          ></svg>
+          <div class="un">
+            <div class="u">
+              <b id="u1">30.0</b><span>Units bought before the dip</span>
+            </div>
+            <div class="u h">
+              <b id="u2">38.5</b><span>Units bought during the dip</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cat" id="types">
+      <p class="m" style="color: var(--mut); margin-bottom: 2vh">Catalogue</p>
+      <h2 class="d">Seven types, one risk ladder</h2>
+      <details>
+        <summary>
+          <span class="m">01</span>Savings and liquid buffer<span
+            ><i class="mt" style="--k: 1"></i
+            ><span class="rk">Very low risk</span></span
+          >
+        </summary>
+        <p>
+          Your safety net for phone repairs or hostel deposits. Low return, high
+          access.
+        </p>
+      </details>
+      <details>
+        <summary>
+          <span class="m">02</span>Fixed deposits and debt<span
+            ><i class="mt" style="--k: 1.6"></i
+            ><span class="rk">Low risk</span></span
+          >
+        </summary>
+        <p>
+          Predictable, slower growth. This is the Slower scenario at about 6%.
+        </p>
+      </details>
+      <details>
+        <summary>
+          <span class="m">03</span>PPF and retirement savings<span
+            ><i class="mt" style="--k: 1.8"></i
+            ><span class="rk">Low risk</span></span
+          >
+        </summary>
+        <p>Long lock-ins that reward patience and discipline.</p>
+      </details>
+      <details>
+        <summary>
+          <span class="m">04</span>Index funds<span
+            ><i class="mt" style="--k: 3"></i
+            ><span class="rk">Medium risk</span></span
+          >
+        </summary>
+        <p>
+          Direct Nifty 50 plans have far lower expense ratios (about 0.1% versus
+          about 1% in regular plans). This is the Middle path.
+        </p>
+      </details>
+      <details>
+        <summary>
+          <span class="m">05</span>Gold<span
+            ><i class="mt" style="--k: 3"></i
+            ><span class="rk">Medium risk</span></span
+          >
+        </summary>
+        <p>A diversifier that behaves differently from shares.</p>
+      </details>
+      <details>
+        <summary>
+          <span class="m">06</span>Broad equity funds<span
+            ><i class="mt" style="--k: 4"></i
+            ><span class="rk">High risk</span></span
+          >
+        </summary>
+        <p>
+          Higher potential, deeper drawdowns. This is the Faster path at about
+          13%, and only for long horizons.
+        </p>
+      </details>
+      <details>
+        <summary>
+          <span class="m">07</span>Direct stocks<span
+            ><i class="mt" style="--k: 5"></i
+            ><span class="rk">Very high risk</span></span
+          >
+        </summary>
+        <p>
+          Concentrated and demanding. Learn the basics before ever considering
+          it.
+        </p>
+      </details>
+    </section>
+
+    <section class="talk">
+      <div class="st" aria-hidden="true">
+        <div>Free<br />forever</div>
+      </div>
+      <p class="m" style="margin-bottom: 3vh">Start</p>
+      <h2 class="d">Start with ₹500</h2>
+      <a class="pill" href="#futures">Build my plan</a>
+    </section>
+    <footer>
+      <b>Milestone</b>Investing education and goal planning for students in
+      India. Educational prototype, simulated data, no financial advice. Nothing
+      here can move real money.
+    </footer>
+
+    <script src="./public/js/script.js"></script>
+  </body>
+</html>
